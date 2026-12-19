@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10142b"/>
+      <stop offset=".55" stop-color="#27306b"/>
+      <stop offset="1" stop-color="#5b2a72"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd166"/>
+      <stop offset="1" stop-color="#ff8fab"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1020" cy="90" r="210" fill="#62e6be" opacity=".14"/>
+  <circle cx="120" cy="570" r="240" fill="#ffd166" opacity=".12"/>
+  <path fill="url(#gold)" d="M150 92l24 58 63 6-47 42 14 62-54-34-54 34 14-62-47-42 63-6z"/>
+  <text x="235" y="168" font-family="Inter, Arial, sans-serif" font-size="54" font-weight="900" fill="#f7f8ff">SawerBintang</text>
+  <text x="110" y="300" font-family="Inter, Arial, sans-serif" font-size="76" font-weight="900" fill="#f7f8ff">Saweran masuk.</text>
+  <text x="110" y="385" font-family="Inter, Arial, sans-serif" font-size="76" font-weight="900" fill="#ffd166">Bukti on-chain.</text>
+  <text x="112" y="465" font-family="Inter, Arial, sans-serif" font-size="31" fill="#d9defc">SEP-7 payment links for Indonesian creators</text>
+  <text x="112" y="515" font-family="Inter, Arial, sans-serif" font-size="27" fill="#62e6be">Non-custodial · Horizon-verified receipts · Stellar Testnet demo</text>
+</svg>
