@@ -6,6 +6,9 @@ SawerBintang lets a creator turn a Stellar address into a shareable invoice page
 
 Built for **Stellar Hacks: Full Orbit**. The included demo runs on **Stellar Testnet** and uses worthless test XLM.
 
+- Live demo: https://akunt4500m-jpg.github.io/sawerbintang/
+- Repository: https://github.com/akunt4500m-jpg/sawerbintang
+
 ## Why this exists
 
 Small Indonesian creators—animation channels, musicians, livestreamers, teachers, and community builders—often have global supporters but no simple checkout. Existing tip pages can be custodial, region-limited, or disconnected from verifiable receipts.

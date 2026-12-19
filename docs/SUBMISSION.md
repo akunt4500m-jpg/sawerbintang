@@ -73,6 +73,6 @@ This version uses classic Stellar payments rather than a Soroban contract. Next 
 
 ## Links to fill before submission
 
-- Public repository: TODO after Nur approves creating/pushing it
-- Live demo: TODO after deployment approval
-- Demo video: TODO after recording approval
+- Public repository: https://github.com/akunt4500m-jpg/sawerbintang
+- Live demo: https://akunt4500m-jpg.github.io/sawerbintang/
+- Demo video: upload pending
