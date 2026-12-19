@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+coverage/
+.sawerbintang-demo-testnet.json
+
+docs/demo-video.mp4
+docs/demo-thumbnail.png

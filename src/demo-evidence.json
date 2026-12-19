@@ -1,0 +1,13 @@
+{
+  "network": "testnet",
+  "invoiceId": "SB-DEMO2026",
+  "memo": "SB-DEMO2026",
+  "amount": "25",
+  "asset": "XLM",
+  "creatorAccount": "GD3YYMEJX576CCX2EKDLDAGB64SUC2JDYYIR7SKZQQHAELVFXHMWBC6Y",
+  "supporterAccount": "GAATZYCZQMM2HJ5DJ45ZVYUK4HHYCABCRYKY6GQONILNL6HNRTTUT6TL",
+  "transactionHash": "2a58ea8feb1013e13abe89e91aad5b2d7656854e6c52ed9388a1f29f13e3fa52",
+  "ledger": 6339538,
+  "createdAt": "2026-12-19T23:02:26Z",
+  "status": "verified-on-stellar-testnet"
+}

@@ -1,0 +1,95 @@
+1
+00:00:00,350 --> 00:00:06,385
+Indonesian creators can reach a global audience, but receiving support is still fragmented.
+
+2
+00:00:06,385 --> 00:00:14,476
+Custodial tip pages hold the money, region-limited rails exclude supporters, and manual transfers leave no public receipt.
+
+3
+00:00:14,476 --> 00:00:20,710
+SawerBintang gives a creator one Stellar payment link, and proves every contribution on-chain.
+
+4
+00:00:21,410 --> 00:00:23,713
+Creating an invoice takes seconds.
+
+5
+00:00:23,713 --> 00:00:31,301
+The creator enters a name, a purpose, their own Stellar address, an amount in XLM or USDC, and an optional goal.
+
+6
+00:00:31,301 --> 00:00:37,736
+Address and amount are validated locally. There is no account, no database, and no seed phrase.
+
+7
+00:00:37,736 --> 00:00:45,730
+The invoice is encoded into the shareable link itself, with a unique memo that fits Stellar's twenty-eight byte limit.
+
+8
+00:00:46,430 --> 00:00:51,125
+The public payment page shows a SEP-7 QR code and wallet deep link.
+
+9
+00:00:51,125 --> 00:00:55,539
+A supporter scans it and signs inside their own Stellar wallet.
+
+10
+00:00:55,539 --> 00:01:00,304
+SawerBintang never custodies funds and never asks for a private key.
+
+11
+00:01:00,304 --> 00:01:05,910
+Payment goes directly from supporter to creator, with the invoice memo attached.
+
+12
+00:01:06,610 --> 00:01:14,387
+Then the app verifies the receipt from Horizon. This is a real Stellar Testnet transaction:
+
+13
+00:01:14,387 --> 00:01:19,258
+twenty-five test XLM, memo SB-DEMO2026, ledger 6,339,538.
+
+14
+00:01:19,258 --> 00:01:26,437
+The invoice is only marked paid when destination, asset, amount, and memo all match.
+
+15
+00:01:26,437 --> 00:01:31,650
+Anyone can open the StellarExpert receipt and check the hash.
+
+16
+00:01:32,350 --> 00:01:40,378
+Matching payments become a transparent goal progress bar and supporter wall, read from on-chain data instead of manual claims.
+
+17
+00:01:40,378 --> 00:01:52,230
+For animation, music, livestream, and education creators in Indonesia, that means global support without building checkout infrastructure, and public proof that support actually arrived.
+
+18
+00:01:52,930 --> 00:01:59,586
+Security is deliberately narrow. Signing is delegated to the supporter's wallet through SEP-7.
+
+19
+00:01:59,586 --> 00:02:07,021
+Testnet is the default, mainnet shows explicit warnings, and USDC recipients are warned about trustlines.
+
+20
+00:02:07,021 --> 00:02:13,890
+Invoice links are public by design, so they are built for public tips, not private authorization.
+
+21
+00:02:14,590 --> 00:02:20,368
+Honestly, this version uses classic Stellar payments, not a Soroban contract yet.
+
+22
+00:02:20,368 --> 00:02:26,504
+There are no hosted profiles, notifications, refunds, or enforced collaborator splits.
+
+23
+00:02:26,504 --> 00:02:35,849
+Next is a Soroban tip jar with splits and refund windows, wallet-kit connect, hosted creator profiles, and indexer-backed receipts.
+
+24
+00:02:35,849 --> 00:02:39,630
+SawerBintang: one link, direct payment, public proof.
