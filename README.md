@@ -8,6 +8,7 @@ Built for **Stellar Hacks: Full Orbit**. The included demo runs on **Stellar Tes
 
 - Live demo: https://akunt4500m-jpg.github.io/sawerbintang/
 - Repository: https://github.com/akunt4500m-jpg/sawerbintang
+- Demo video: https://youtu.be/gIPQI9OFMgc
 
 ## Why this exists
 
